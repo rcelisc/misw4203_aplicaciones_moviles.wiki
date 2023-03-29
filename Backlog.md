@@ -1,4 +1,4 @@
-Listo de historias de Usuario
+**Backlog de historias de de usuarios "Vinilo"
 
 |Código |Nombre |Descripción |Responsable |
 |:------|:---:|:---:|:---:|
