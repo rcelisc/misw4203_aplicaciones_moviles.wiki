@@ -1,7 +1,7 @@
 ## [1. Insertion](1.-Equipo-de-desarrollo)
 * [Conformación](Equipo-de-desarrollo)
 * [Flujo de trabajo](Flujo-de-trabajo)
-* [Canvas del equipo](Canvas-del-equipo)
+* [Hisotorias de Usuario](Historias-Usuarios)
 * [Cálculo de la velocidad del equipo](Cálculo-de-la-velocidad-del-equipo)
 * [Estrategias para el desarollo](Estrategias-para-el-desarollo)
 ----------------------------
