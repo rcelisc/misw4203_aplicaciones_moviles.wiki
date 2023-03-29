@@ -3,7 +3,6 @@
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Hisotorias de Usuario](Historias-Usuarios)
 * [Cálculo de la velocidad del equipo](Cálculo-de-la-velocidad-del-equipo)
-* [Estrategias para el desarollo](Estrategias-para-el-desarollo)
 ----------------------------
 ## [2. Sprint 1](2.-Sprint_1)
 * [Inicio](Sprint1-Inicio)
