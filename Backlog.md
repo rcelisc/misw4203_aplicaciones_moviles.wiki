@@ -3,7 +3,7 @@ Listo de historias de Usuario
 |Código | Nombre | Descripción | Responsable|
 |:------|:---:|:---:|:---:|
 |HU001 |	Ver listado de entrenadores	| Como Administrador quiero ver el listado de Entrenadores registrados para poderlos administrar.    |	Administrador|
-|HU003 |	Ver listado de rutinas	| Como Entrenador quiero ver el listado de rutinas para realizar gestión sobre cada rutina.  |	Entrenador|
+|HU003 |	Consultar catálogo de álbumes	| Como Entrenador quiero ver el listado de rutinas para realizar gestión sobre cada rutina.  |	Entrenador|
 |HU004 |	Ver detalle de rutina	| Como Entrenador quiero ver detalle de rutina para para revisar su descripción y el listado de ejercicios que la conforman. |	Entrenador|
 |HU002 |	Registrar rutina	| Como Entrenador quiero registrar una rutina en la aplicación para utilizarla con los Clientes y también que puedan ser utilizadas por todos los Entrenadores.  |	Entrenador|
 |HU005 |	Editar rutinas	| Como Entrenador quiero tener la opción de editar rutinas para modificar su nombre, descripción y los ejercicios que la conforman.  | Entrenador|
