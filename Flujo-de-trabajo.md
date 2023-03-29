@@ -3,7 +3,7 @@
 ### Repositorios
 |Nombre |Ubicación(url/directorio)|Proposito|
 |-------|-------------------------|--------|
-|Repositorio Proyecto|https://github.com/MISW-4101-Practicas/MISW4101-202214-Grupo032|Proyecto Auto-Perfecto|
+|Repositorio Proyecto|https://github.com/rcelisc/misw4203_aplicaciones_moviles|Vinilo|
 ||||
 ||||
 
