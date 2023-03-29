@@ -1,24 +1,164 @@
 Listo de historias de Usuario
 
-|Código | Nombre | Descripción | Responsable|
-|:------|:---:|:---:|:---:|
-|HU001 |	Ver listado de entrenadores	| Como Administrador quiero ver el listado de Entrenadores registrados para poderlos administrar.    |	Administrador|
-|HU003 |	Consultar catálogo de álbumes	| Como Entrenador quiero ver el listado de rutinas para realizar gestión sobre cada rutina.  |	Entrenador|
-|HU004 |	Ver detalle de rutina	| Como Entrenador quiero ver detalle de rutina para para revisar su descripción y el listado de ejercicios que la conforman. |	Entrenador|
-|HU002 |	Registrar rutina	| Como Entrenador quiero registrar una rutina en la aplicación para utilizarla con los Clientes y también que puedan ser utilizadas por todos los Entrenadores.  |	Entrenador|
-|HU005 |	Editar rutinas	| Como Entrenador quiero tener la opción de editar rutinas para modificar su nombre, descripción y los ejercicios que la conforman.  | Entrenador|
-|HU006 |	Eliminar rutinas	| Como Entrenador quiero tener la opción de eliminar una rutina para eliminar una rutina que no deseo utilizar o que no sea útil.    |	Entrenador|
-|HU007 |	Asociar rutina a cliente	| Como Entrenador quiero agregar una rutina a Cliente para permitirle utilizar la rutina en su entrenamiento.    |	Entrenador|
-|HU008 |	Agregar usuario y contraseña de cliente	| Como Entrenador quiero poder ingresar usuario y contraseña del Cliente al crear su cuenta para permitirle acceder a la aplicación. |	Entrenador|
-|HU009 |	Iniciar sesión	| Como Cliente quiero iniciar sesión para acceder a la aplicación y consultar mi progreso.   |	Cliente|
-|HU010 |	Cerrar sesión	| Como Cliente quiero cerrar sesión para salir de la aplicación. |	Cliente|
-|HU013 |	Consultar información entrenamientos	| Como Cliente quiero consultar la información de los entrenamientos realizados para saber lo registrado por Entrenador. |	Cliente|
-|HU014 |	Ver reporte entrenamientos	| Como Cliente quiero ver el reporte de entrenamientos para conocer datos detallados del entrenamiento.  |	Cliente|
-|HU015 |	Agregar entrenador	| Como Administrador quiero agregar Entrenador para permitirle acceder a la aplicación.  |	Administrador|
-|HU016 |	Editar información entrenador	| Como Administrador quiero editar información de Entrenador para actualizar su información. |	Administrador|
-|HU017 |	Borrar entrenador	| Como Administrador quiero borrar Entrenador para eliminar al usuario de la aplicación. |	Administrador|
-|HU011 |	Editar usuario y contraseña	| Como Cliente quiero tener la opción de editar la información de seguridad para editar mi usuario y contraseña. |	Cliente|
-|HU012 |	Editar información personal	| Como Cliente quiero gestionar la información personal para actualizar el usuario.  |	Cliente|
-|HU019 |	Editar el orden de los ejercicios en las rutinas	| Como Entrenador quiero tener la opción de editar el orden de los ejercicios de una rutina para ordenar los ejercicios que conforman una rutina.    |	Entrenador|
-|HU020 |	Agregar el número de repeticiones / series de ejercicios en cada rutina	| Como Entrenador quiero tener la opción de editar el orden de los ejercicios de una rutina para ordenar los ejercicios que conforman una rutina.    |	Entrenador|
-|HU018 |	Acceder a todas las funcionalidades del entrenador	| Como Administrador quiero tener todas las opciones que tiene el usuario Entrenador para poder realizar la misma gestión que realiza un Entrenador. |	Administrador|
+|Código |Nombre |Descripción |Responsable |
+|HU001 |Consultar catálogo de álbumes |Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los más interesantes. |Usuario visitante |
+|HU002 |Consultar la información detallada de un álbum |Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él.  |Usuario visitante |
+|HU003 |Consultar el listado de artistas |Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan. |Usuario visitante |
+|HU004 |Consultar información detallada de un artista |Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. |Usuario visitante |
+|HU005 |Consultar listado de coleccionistas |Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |Usuario visitante |
+|HU006 |Consultar la información detallada de coleccionista |Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |Usuario visitante |
+|HU007 |Crear un álbum |Como coleccionista quiero agregar un álbum al listado. |Usuario coleccionista |
+|HU008 |Asociar tracks con un álbum |Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. |Usuario coleccionista |
+|HU009 |Comentar un álbum |Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. |Usuario coleccionista |
+|HU010 |Agregar artistas favoritos |Como coleccionista quiero agregar músicos a una banda para actualizar su |Usuario coleccionista |
+|HU011 |Agregar álbum a coleccionista |Como coleccionista quiero agregar un álbum para poder venderlo o |Usuario coleccionista |
+|HU012 |Agregar músicos a una banda |Como coleccionista quiero agregar músicos a una banda para actualizar su |Usuario coleccionista |
+|HU013 |Crear premios |Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas. |Usuario coleccionista |
+|HU014 |Agregar un premio a un artista |Como coleccionista quiero agregar un premio a un artista para actualizar su |Usuario coleccionista |
+|HU015 |Agregar un álbum a un artista |Como coleccionista quiero agregar un álbum a un artista para actualizar su |Usuario coleccionista |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
