@@ -1,5 +1,3 @@
-## [0. Contenido](Home)
-
 ## [1. Insertion](1.-Equipo-de-desarrollo)
 * [Conformación](Equipo-de-desarrollo)
 * [Flujo de trabajo](Flujo-de-trabajo)
