@@ -1,8 +1,7 @@
 ## [1. Insertion](1.-Equipo-de-desarrollo)
 * [Conformación](Equipo-de-desarrollo)
 * [Flujo de trabajo](Flujo-de-trabajo)
-* [Hisotorias de Usuario](Historias-Usuarios)
-* [Cálculo de la velocidad del equipo](Cálculo-de-la-velocidad-del-equipo)
+* [Backlog](Backlog)
 ----------------------------
 ## [2. Sprint 1](2.-Sprint_1)
 * [Inicio](Sprint1-Inicio)
