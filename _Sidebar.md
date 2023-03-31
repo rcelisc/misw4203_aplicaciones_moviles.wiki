@@ -2,6 +2,7 @@
 * [Conformación](Equipo-de-desarrollo)
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Backlog](Backlog)
+* [Contrato](Contrato)
 ----------------------------
 ## [2. Sprint 1](2.-Sprint_1)
 * [Inicio](Sprint1-Inicio)
