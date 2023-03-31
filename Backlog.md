@@ -1,4 +1,4 @@
-**Backlog de historias de de usuarios "Vinilo"
+## Backlog de historias de de usuarios "Vinilo App"
 
 |Código |Nombre |Descripción |Responsable |
 |:------|:---:|:---:|:---:|
