@@ -7,7 +7,7 @@
 |[HU003](https://github.com/rcelisc/misw4203_aplicaciones_moviles/issues/3) |Consultar el listado de artistas |Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan. |Usuario visitante |
 |[HU004](https://github.com/rcelisc/misw4203_aplicaciones_moviles/issues/4) |Consultar información detallada de un artista |Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. |Usuario visitante |
 |[HU005](https://github.com/rcelisc/misw4203_aplicaciones_moviles/wiki/HU005) |Consultar listado de coleccionistas |Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |Usuario visitante |
-|[HU006](https://github.com/rcelisc/misw4203_aplicaciones_moviles/issues/6) |Consultar la información detallada de coleccionista |Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |Usuario visitante |
+|[HU006](https://github.com/rcelisc/misw4203_aplicaciones_moviles/wiki/HU006) |Consultar la información detallada de coleccionista |Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |Usuario visitante |
 |[HU007](https://github.com/rcelisc/misw4203_aplicaciones_moviles/wiki/HU007) |Crear un álbum |Como coleccionista quiero agregar un álbum al listado. |Usuario coleccionista |
 |[HU008](https://github.com/rcelisc/misw4203_aplicaciones_moviles/wiki/HU008) |Asociar tracks con un álbum |Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. |Usuario coleccionista |
 |HU009 |Comentar un álbum |Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. |Usuario coleccionista |
