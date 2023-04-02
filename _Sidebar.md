@@ -3,6 +3,7 @@
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Backlog](Backlog)
 * [Contrato](Contrato-1)
+* [Mockups](Mockups)
 * [Reuniones](https://github.com/rcelisc/misw4203_aplicaciones_moviles/wiki/Insertion---reuniones)
 ----------------------------
 ## [2. Sprint 1](2.-Sprint_1)
