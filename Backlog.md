@@ -3,7 +3,7 @@
 |Código |Nombre |Descripción |Responsable |
 |:------|:---:|:---:|:---:|
 |[HU001](https://github.com/rcelisc/misw4203_aplicaciones_moviles/wiki/HU001) |Consultar catálogo de álbumes |Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los más interesantes. |Usuario visitante |
-|[HU002](https://github.com/rcelisc/misw4203_aplicaciones_moviles/issues/2) |Consultar la información detallada de un álbum |Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él.  |Usuario visitante |
+|[HU002](https://github.com/rcelisc/misw4203_aplicaciones_moviles/wiki/HU002) |Consultar la información detallada de un álbum |Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él.  |Usuario visitante |
 |[HU003](https://github.com/rcelisc/misw4203_aplicaciones_moviles/issues/3) |Consultar el listado de artistas |Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan. |Usuario visitante |
 |[HU004](https://github.com/rcelisc/misw4203_aplicaciones_moviles/issues/4) |Consultar información detallada de un artista |Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. |Usuario visitante |
 |[HU005](https://github.com/rcelisc/misw4203_aplicaciones_moviles/wiki/HU005) |Consultar listado de coleccionistas |Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |Usuario visitante |
