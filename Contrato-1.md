@@ -5,6 +5,13 @@ Para acceder al contrato completo se requiere usar una cuenta uniandes.
 ## Responsable revisión semana 1  
 Jorge Eliecer Castaño Valencia 
 
+| Semana | Responsable|
+|---|---|
+|1, 5|Jorge Eliecer Castaño Valencia|
+|2, 6|Luis Felipe Navarro Julio|
+|3, 7|Rodolfo Celis Campos|
+|4, 8|James Montealegre Gutierrez|
+
 ## Franja principal
 El lunes de 9 pm a 10 pm. 
 
