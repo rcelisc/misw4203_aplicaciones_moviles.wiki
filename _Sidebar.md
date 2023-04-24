@@ -5,8 +5,8 @@
 * [Contrato](Contrato-1)
 * [Wireframes](Wireframes)
 * [Reuniones](https://github.com/rcelisc/misw4203_aplicaciones_moviles/wiki/Insertion---reuniones)
-* [Retrospectiva Youtube] (https://youtu.be/AoXvqTtHVXo)
-* [Retrospectiva Star Fish (Miro) ] (https://miro.com/app/board/uXjVMQRZSGI=/)
+* [Retrospectiva Youtube](https://youtu.be/AoXvqTtHVXo)
+* [Retrospectiva Star Fish (Miro) ](https://miro.com/app/board/uXjVMQRZSGI=/)
 ----------------------------
 ## [2. Sprint 1](2.-Sprint_1)
 * [Inicio](Sprint1-Inicio)
