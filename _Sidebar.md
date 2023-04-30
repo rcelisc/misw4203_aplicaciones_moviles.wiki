@@ -15,12 +15,12 @@
 * [Diseño arquitectónico](Diseño-Arquitectónico)
 
 ----------------------------
-## [3. Sprint 2,](3.-Sprint_2)
+## [3. Sprint 2](3.-Sprint_2)
 * [Inicio](Sprint2-Inicio)
 * [Construcción](Sprint2-Construcción)
 * [Transición](Sprint2-Transición)
 
-## [4. Sprint 3.](4.-Sprint_3)
+## [4. Sprint 3](4.-Sprint_3)
 * [Inicio](Sprint3-Inicio)
 * [Construcción](Sprint3-Construcción)
 * [Transición](Sprint3-Transición)
