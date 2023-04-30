@@ -9,7 +9,7 @@ En el siguiente diagrama se puede apreciar la implementación del patrón de arq
 Importante resaltar que el diseño arquitectónico refleja la implementación de las historias de usuario seleccionadas (HU001, HU003 y HU005).  
 ![image](https://user-images.githubusercontent.com/31069035/235329370-78057658-8c1d-471a-96e5-2a641a7d6016.png)
 
-Adicional a la arquitectura MVVM, se hizo uso del patrón de Repository Pattern y Service Adapter Pattern estando estos en los siguientes paquetes:
+Adicional a la arquitectura MVVM, se hizo uso del patrón de Repository Pattern y Service Adapter Pattern estando estos en los siguientes paquetes:  
 ![image](https://user-images.githubusercontent.com/31069035/235329971-e2e5fefd-8db9-40ab-8d78-03c39e81a160.png)
 ![image](https://user-images.githubusercontent.com/31069035/235329977-f268784d-22fe-4737-9e04-d738500c12a1.png)
 
