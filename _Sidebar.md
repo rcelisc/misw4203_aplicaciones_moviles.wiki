@@ -10,7 +10,7 @@
 ----------------------------
 ## [2. Sprint 1](2.-Sprint_1)
 * [Diseño arquitectónico](Diseño-Arquitectónico)
-* [APK](https://github.com/rcelisc/misw4203_aplicaciones_moviles/tree/develop/apk-releases)
+* [APK](https://github.com/rcelisc/misw4203_aplicaciones_moviles/tree/main/apk-releases)
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles767/ERHdaqQawwBFrKhBGjirCxQBtKpAjjwIdQAgdzjUPTiKxQ?e=15ILuV)
 
 ----------------------------
