@@ -12,6 +12,9 @@
 * [Inicio](Sprint1-Inicio)
 * [Construcción](Sprint1-Construcción)
 * [Transición](Sprint1-Transición)
+* [Transición](Sprint1-Transición)
+* [Diseño arquitectónico](Diseño-Arquitectónico)
+
 ----------------------------
 ## [3. Sprint 2,](3.-Sprint_2)
 * [Inicio](Sprint2-Inicio)
