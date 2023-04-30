@@ -9,17 +9,14 @@
 * [Retrospectiva Inception Semana 3 - Star Fish (Miro) ](https://miro.com/app/board/uXjVMQRZSGI=/)
 ----------------------------
 ## [2. Sprint 1](2.-Sprint_1)
-* [Inicio](Sprint1-Inicio)
-* [Construcción](Sprint1-Construcción)
-* [Transición](Sprint1-Transición)
 * [Diseño arquitectónico](Diseño-Arquitectónico)
+* [APK](https://github.com/rcelisc/misw4203_aplicaciones_moviles/tree/develop/apk-releases)
 
 ----------------------------
 ## [3. Sprint 2](3.-Sprint_2)
 * [Inicio](Sprint2-Inicio)
 * [Construcción](Sprint2-Construcción)
 * [Transición](Sprint2-Transición)
-* [APK](https://github.com/rcelisc/misw4203_aplicaciones_moviles/tree/develop/apk-releases)
 
 ## [4. Sprint 3](4.-Sprint_3)
 * [Inicio](Sprint3-Inicio)
