@@ -19,6 +19,7 @@
 * [Inicio](Sprint2-Inicio)
 * [Construcción](Sprint2-Construcción)
 * [Transición](Sprint2-Transición)
+* [apk](https://github.com/rcelisc/misw4203_aplicaciones_moviles/tree/develop/apk-releases)
 
 ## [4. Sprint 3](4.-Sprint_3)
 * [Inicio](Sprint3-Inicio)
