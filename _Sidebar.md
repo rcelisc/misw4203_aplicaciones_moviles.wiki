@@ -14,6 +14,7 @@
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles767/ERHdaqQawwBFrKhBGjirCxQBtKpAjjwIdQAgdzjUPTiKxQ?e=15ILuV)
 * [Reunión # 3 (17/04/2023) - Inicio del Sprint](https://youtu.be/o7YHuPqkvIY)
 * [Reunión # 4 (24/04/2023) - Finalizando el Sprint](https://youtu.be/Bw8I7kXUFTo)
+* [Retrospectiva Sprint 1 - Star Fish (Miro) ](https://miro.com/app/board/uXjVMLILLvw=/?share_link_id=35936877410)
 
 ----------------------------
 ## [3. Sprint 2](3.-Sprint_2)
