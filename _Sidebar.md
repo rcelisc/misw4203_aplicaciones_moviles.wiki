@@ -18,9 +18,6 @@
 
 ----------------------------
 ## [3. Sprint 2](3.-Sprint_2)
-* [Inicio](Sprint2-Inicio)
-* [Construcción](Sprint2-Construcción)
-* [Transición](Sprint2-Transición)
 * [Reunión # 5 (01/05/2023) - Iniciando segundo Sprint](https://youtu.be/KYWlY0pssXE)
 
 
