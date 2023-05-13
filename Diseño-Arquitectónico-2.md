@@ -3,8 +3,8 @@
 ## Arquitectura de paquetes
 En el siguiente diagrama se puede apreciar la implementación del patrón de arquitectura MVVM, presentado en la sesión "Diagrama de arquitectura". Dentro de la aplicación (app) tenemos tres componentes principales:
 * La capa de presentation, que contiene los componentes de views junto con sus correspondientes viewmodels.
-* La capa de data, que contiene todos los componentes de la lógica de negocio. Comenzando con el nivel inferior, donde tenemos el model, el datasource (en este caso solo tendremos remoteDataSources, donde el paquete network sirve como utilidad), y finalmente el repositorio para entregar al viewmodel de presentation.
-* El componente di es el inyector de dependencias y contiene todos los inyectores necesarios para que la aplicación tenga alta coherencia y bajo acoplamiento.  
+* La capa de data, que contiene todos los componentes de la lógica de negocio. Comenzando con el nivel inferior, donde tenemos el model, el datasource (donde tenemos remoteDataSource y localDataSource de cache, donde el paquete network y cache sirven como utilidad), y finalmente el repositorio para entregar al viewmodel de presentation.
+* El componente DI es el inyector de dependencias y contiene todos los inyectores necesarios para que la aplicación tenga alta coherencia y bajo acoplamiento.  
 
 Importante resaltar que el diseño arquitectónico refleja la implementación de las historias de usuario seleccionadas (HU001, HU002, HU003, HU004, HU005 y HU006).  
 ![image](https://github.com/rcelisc/misw4203_aplicaciones_moviles/assets/31069035/376d6a5f-b7a8-4cc6-8f40-d74c9b1dcee5)
