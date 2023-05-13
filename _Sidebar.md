@@ -18,8 +18,9 @@
 
 ----------------------------
 ## [3. Sprint 2](3.-Sprint_2)
+* [Diseño arquitectónico](Diseño-Arquitectónico-2)
+* [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles767/ERHdaqQawwBFrKhBGjirCxQBtKpAjjwIdQAgdzjUPTiKxQ?e=15ILuV)
 * [Reunión # 5 (01/05/2023) - Iniciando segundo Sprint](https://youtu.be/KYWlY0pssXE)
-
 
 ## [4. Sprint 3](4.-Sprint_3)
 * [Inicio](Sprint3-Inicio)
