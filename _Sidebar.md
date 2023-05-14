@@ -23,7 +23,7 @@
 * [Perfilamiento](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles767/ERxOg7I3vmNMldM262SHzBkBQfEuAr4Hu5Rx3tkXQlFgSg?e=V9B7w1)
 * [Commit micro-optimizaciones](https://github.com/rcelisc/misw4203_aplicaciones_moviles/commit/257385a8a99dc306fbd350369d96e028f755d0ad)
 * [Reunión # 5 (01/05/2023) - Iniciando segundo Sprint](https://youtu.be/KYWlY0pssXE)
-
+* [Reunión # 6 (08/05/2023) - Iniciando segundo Sprint](https://youtu.be/JaZG6vIAGlw)
 
 ## [4. Sprint 3](4.-Sprint_3)
 * [Inicio](Sprint3-Inicio)
