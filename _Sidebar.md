@@ -22,7 +22,7 @@
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles767/EdCqlYwNBBxDsHxmGv1hFgcBtpwXHVKArZ9HAN7D4iRKuA?e=t8wO2O)
 * [Perfilamiento](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles767/ERxOg7I3vmNMldM262SHzBkBQfEuAr4Hu5Rx3tkXQlFgSg?e=V9B7w1)
 * [Commit micro-optimizaciones](https://github.com/rcelisc/misw4203_aplicaciones_moviles/commit/257385a8a99dc306fbd350369d96e028f755d0ad)
-* [APK](https://github.com/rcelisc/misw4203_aplicaciones_moviles/blob/main/app/release/app-release.apk)
+* [APK](https://github.com/rcelisc/misw4203_aplicaciones_moviles/tree/main/app/release)
 * [Reunión # 5 (01/05/2023) - Iniciando segundo Sprint](https://youtu.be/KYWlY0pssXE)
 * [Reunión # 6 (08/05/2023) - Iniciando segundo Sprint](https://youtu.be/JaZG6vIAGlw)
 
