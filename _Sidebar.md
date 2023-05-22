@@ -29,3 +29,4 @@
 * [Inicio](Sprint3-Inicio)
 * [Construcción](Sprint3-Construcción)
 * [Transición](Sprint3-Transición)
+* [Reunión # 7 (15/05/2023) - Iniciando tercer Sprint](https://youtu.be/0wzCoaTexN0)
