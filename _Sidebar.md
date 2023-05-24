@@ -30,3 +30,5 @@
 * [Construcción](Sprint3-Construcción)
 * [Transición](Sprint3-Transición)
 * [Reunión # 7 (15/05/2023) - Iniciando tercer Sprint](https://youtu.be/0wzCoaTexN0)
+* [Reunión # 8 (23/05/2023) - Rerunión semana 8 - Finalizando Sprint](https://youtu.be/ZULYGVea_gE)
+
