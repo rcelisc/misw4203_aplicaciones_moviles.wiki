@@ -7,7 +7,7 @@ En el siguiente diagrama se puede apreciar la implementación del patrón de arq
 * El componente DI es el inyector de dependencias y contiene todos los inyectores necesarios para que la aplicación tenga alta coherencia y bajo acoplamiento.  
 
 Importante resaltar que el diseño arquitectónico refleja la implementación de las historias de usuario seleccionadas (HU001, HU002, HU003, HU004, HU005 y HU006).  
-![image](https://github.com/rcelisc/misw4203_aplicaciones_moviles/assets/31069035/376d6a5f-b7a8-4cc6-8f40-d74c9b1dcee5)
+![image](https://github.com/rcelisc/misw4203_aplicaciones_moviles/assets/31069035/03c2a1c8-8fa0-43df-a81f-acaea116a5f2)
 
 Adicional a la arquitectura MVVM, se hizo uso del patrón de Repository Pattern y Service Adapter Pattern estando estos en los siguientes paquetes:  
 ![image](https://user-images.githubusercontent.com/31069035/235329971-e2e5fefd-8db9-40ab-8d78-03c39e81a160.png)
@@ -16,7 +16,7 @@ Adicional a la arquitectura MVVM, se hizo uso del patrón de Repository Pattern 
 
 ## Diagrama de arquitectura
 Patrón de arquitectura MVVM.
-![image](https://github.com/rcelisc/misw4203_aplicaciones_moviles/assets/31069035/fec03895-fde0-4259-aa44-0505eb46d202)
+![image](https://github.com/rcelisc/misw4203_aplicaciones_moviles/assets/31069035/13d92d4f-492a-45af-bb35-11aed9462c40)
 
 ## Diagrama de contexto
 Según el contexto del problema, tenemos "Se espera que por medio de este sistema los usuarios visitantes y los coleccionistas puedan conocer los vinilos disponibles..."
