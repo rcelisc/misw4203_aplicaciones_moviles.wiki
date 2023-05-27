@@ -28,6 +28,7 @@
 ## [4. Sprint 3](4.-Sprint_3)
 * [Diseño arquitectónico](Diseño-Arquitectónico-3)
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles767/Ef0ecSqTmb1Hn5IaKudNlLUBfg3qAvc5MyRBx0YnVDKw_w?e=CO2ciY)
+* [APK](https://github.com/rcelisc/misw4203_aplicaciones_moviles/blob/main/app/release/app-release.apk)
 * [Reunión # 7 (15/05/2023) - Iniciando tercer Sprint](https://youtu.be/0wzCoaTexN0)
 * [Reunión # 8 (23/05/2023) - Rerunión semana 8 - Finalizando Sprint](https://youtu.be/ZULYGVea_gE)
 
