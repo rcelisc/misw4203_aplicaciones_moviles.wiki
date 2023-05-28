@@ -30,5 +30,7 @@
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles767/Ef0ecSqTmb1Hn5IaKudNlLUBfg3qAvc5MyRBx0YnVDKw_w?e=CO2ciY)
 * [APK](https://github.com/rcelisc/misw4203_aplicaciones_moviles/blob/main/app/release/)
 * [Reunión # 7 (15/05/2023) - Iniciando tercer Sprint](https://youtu.be/0wzCoaTexN0)
-* [Reunión # 8 (23/05/2023) - Rerunión semana 8 - Finalizando Sprint](https://youtu.be/ZULYGVea_gE)
+* [Reunión # 8 (23/05/2023) - Reunión semana 8 - Finalizando Sprint](https://youtu.be/ZULYGVea_gE)
+* [Profiling de las historias HU001 a la HU 006](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles767/ERxOg7I3vmNMldM262SHzBkBQfEuAr4Hu5Rx3tkXQlFgSg?e=ARIDC1)
+* [Profiling de las historias HU007 a la HU 008](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles767/ERdMVMbE7gtNjPof9C9cK3gBk7ie2yNjyEKLciejgm9I3A?e=JXG2M1)
 
